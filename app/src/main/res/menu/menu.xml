@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <item
+        android:id="@+id/action_change_port"
+        android:title="Change Port Number" />
+    <item
+        android:id="@+id/action_anonymous_access"
+        android:title="Anonymous Access" />
+    <item
+        android:id="@+id/action_manage_users"
+        android:title="Manage Users" />
+    <item
+        android:id="@+id/action_advance_settings"
+        android:title="Advance Settings" />
+    <item
+        android:id="@+id/action_change_themes"
+        android:title="Change Themes" />
+    <item
+        android:id="@+id/action_help"
+        android:title="Help" />
+    <item
+        android:id="@+id/action_feedback"
+        android:title="@string/feedback" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/about" />
+</menu>
